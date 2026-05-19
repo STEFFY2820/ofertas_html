@@ -2,7 +2,7 @@
 import os
 
 # Carpeta donde estan los HTML
-carpeta_html = r"D:\Stephany Chiroque\MEF_2026\CARGA_OBSERVATORIO_INMOBILIARIO\html_ofertas"
+carpeta_html = r"D:\Stephany Chiroque\MEF_2026\CARGA_OBSERVATORIO_INMOBILIARIO\html_pre2"
 
 for archivo in os.listdir(carpeta_html):
 
